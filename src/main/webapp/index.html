@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>College Library - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-body">
+    <div class="login-container">
+        <h2>College Library Portal</h2>
+        <p class="subtitle">Login with your College Email ID</p>
+        
+        <form action="LoginServlet" method="post" onsubmit="return validateForm()">
+            <label>Login As:</label>
+            <select name="role" required>
+                <option value="student">Student</option>
+                <option value="admin">Librarian (Admin)</option>
+            </select>
+
+            <label>College Email ID:</label>
+            <input type="email" name="email" placeholder="e.g., jeniCS@college.ac.in" required>
+
+            <label>Password:</label>
+            <input type="password" name="password" placeholder="Enter password" required>
+
+            <button type="submit" class="btn-primary">Login</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="navbar">
+        <h2>Student Library Portal</h2>
+        <a href="LoginServlet" class="btn-logout">Logout</a>
+    </div>
+
+    <div class="container">
+        <div class="menu-links">
+            <a href="StudentServlet?action=myBooks" class="btn-menu">My Borrowed Books & History</a>
+
+            <a href="StudentServlet?action=profile" class="btn-menu">My Profile</a>
+        </div>
+
+        <hr>
+
+        <div class="form-box">
+            <h3>Search Library Books</h3>
+            <form action="StudentServlet" method="get">
+                <input type="hidden" name="action" value="search">
+                <input type="text" name="keyword" placeholder="Enter Book Title, Author or Department (or leave empty for all)">
+                <button type="submit" class="btn-primary">Search Books</button>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
